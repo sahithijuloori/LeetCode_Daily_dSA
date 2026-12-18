@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0443-string-compression) |
 | [0876-middle-of-the-linked-list](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0905-sort-array-by-parity) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0020-valid-parentheses) |
 | [0392-is-subsequence](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0392-is-subsequence) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0443-string-compression](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0443-string-compression) |
 | [0678-valid-parenthesis-string](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/sahithijuloori/LeetCode_Daily_dSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
